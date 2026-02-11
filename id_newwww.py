@@ -347,7 +347,6 @@ class IDCardGenerator:
 
 
 
-
     def __init__(self, root):
         self.root = root
         self.root.title("ID Card Generator System - Shah & Anchor Kutchhi Engineering College")
@@ -1443,3 +1442,4 @@ if __name__ == "__main__":
     login = LoginPage(root, on_login_success)
 
     root.mainloop()
+
