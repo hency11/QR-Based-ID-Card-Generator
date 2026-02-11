@@ -307,9 +307,9 @@ class LoginPage:
 class IDCardGenerator:
     
     # 🔹 EMAIL CONFIGURATION
-    EMAIL_SENDER = "patelhencycs2424@gmail.com"
+    EMAIL_SENDER = "abcd@gmail.com"
     EMAIL_PASSWORD = "abc"
-    EMAIL_RECEIVER = "hency1106@gmail.com"
+    EMAIL_RECEIVER = "abc06@gmail.com"
 
     def scan_qr_with_camera(self):
         cap = cv2.VideoCapture(0)
@@ -1441,4 +1441,5 @@ if __name__ == "__main__":
         app = IDCardGenerator(root)
     
     login = LoginPage(root, on_login_success)
+
     root.mainloop()
